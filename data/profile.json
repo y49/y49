@@ -9,7 +9,7 @@
     "name": "tlive",
     "description": "Self-hosted remote approvals + live monitoring for Claude Code / Codex — via Telegram, Feishu, or a web terminal. Any subscription or API key.",
     "language": "TypeScript",
-    "stars": 216,
+    "stars": 215,
     "forks": 33,
     "releases": 44,
     "mergedPrs": 53,
@@ -857,7 +857,7 @@
   "upstream": [
     {
       "slug": "langgenius/dify",
-      "stars": 162180,
+      "stars": 162251,
       "number": 27546,
       "title": "fix: improve infinite scroll observer responsiveness",
       "url": "https://github.com/langgenius/dify/pull/27546",
