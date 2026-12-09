@@ -857,7 +857,7 @@
   "upstream": [
     {
       "slug": "langgenius/dify",
-      "stars": 162657,
+      "stars": 162724,
       "number": 27546,
       "title": "fix: improve infinite scroll observer responsiveness",
       "url": "https://github.com/langgenius/dify/pull/27546",
@@ -865,7 +865,7 @@
     },
     {
       "slug": "Smithay/smithay",
-      "stars": 3435,
+      "stars": 3436,
       "number": 2318,
       "title": "drm/compositor: Don't panic if mapping the cursor buffer fails",
       "url": "https://github.com/Smithay/smithay/pull/2318",
