@@ -25,7 +25,7 @@
       "webhook"
     ],
     "createdAt": "2026-02-27T01:07:14Z",
-    "pushedAt": "2026-12-21T02:55:15Z",
+    "pushedAt": "2026-12-24T10:00:10Z",
     "daysPerRelease": 6.3,
     "releaseSpanDays": 277
   },
@@ -857,7 +857,7 @@
   "upstream": [
     {
       "slug": "langgenius/dify",
-      "stars": 163615,
+      "stars": 163649,
       "number": 27546,
       "title": "fix: improve infinite scroll observer responsiveness",
       "url": "https://github.com/langgenius/dify/pull/27546",
@@ -865,7 +865,7 @@
     },
     {
       "slug": "Smithay/smithay",
-      "stars": 3466,
+      "stars": 3467,
       "number": 2318,
       "title": "drm/compositor: Don't panic if mapping the cursor buffer fails",
       "url": "https://github.com/Smithay/smithay/pull/2318",
