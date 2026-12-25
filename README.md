@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Terminal session: 49 — backend and AI agent tooling, Go, TypeScript, self-hosted infra. One shipped project, 45 releases in 277 days." src="assets/hero-light.svg" width="840">
+  <img alt="Terminal session: 49 — backend and AI agent tooling, Go, TypeScript, self-hosted infra. One shipped project, 47 releases in 281 days." src="assets/hero-light.svg" width="840">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
-  <img alt="tlive: 215 stars, 32 forks, 45 releases, 54 merged PRs, a release every 6.3 days, with its star growth curve." src="assets/card-light.svg" width="840">
+  <img alt="tlive: 215 stars, 32 forks, 47 releases, 56 merged PRs, a release every 6.1 days, with its star growth curve." src="assets/card-light.svg" width="840">
 </picture>
 
 **[y49/tlive](https://github.com/y49/tlive)** — Self-hosted remote approvals + live monitoring for Claude Code / Codex — via Telegram, Feishu, or a web terminal. Any subscription or API key.

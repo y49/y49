@@ -11,8 +11,8 @@
     "language": "TypeScript",
     "stars": 215,
     "forks": 32,
-    "releases": 45,
-    "mergedPrs": 54,
+    "releases": 47,
+    "mergedPrs": 56,
     "topics": [
       "ai-coding",
       "claude-code",
@@ -25,9 +25,9 @@
       "webhook"
     ],
     "createdAt": "2026-02-27T01:07:14Z",
-    "pushedAt": "2026-12-24T10:00:10Z",
-    "daysPerRelease": 6.3,
-    "releaseSpanDays": 277
+    "pushedAt": "2026-12-25T01:53:25Z",
+    "daysPerRelease": 6.1,
+    "releaseSpanDays": 281
   },
   "stars": {
     "from": "2026-02-27T01:07:14Z",
@@ -857,7 +857,7 @@
   "upstream": [
     {
       "slug": "langgenius/dify",
-      "stars": 163670,
+      "stars": 163689,
       "number": 27546,
       "title": "fix: improve infinite scroll observer responsiveness",
       "url": "https://github.com/langgenius/dify/pull/27546",
